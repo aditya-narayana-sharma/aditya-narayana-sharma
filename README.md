@@ -1,298 +1,288 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f3460,100:533483&height=200&section=header&text=Aditya%20Narayana%20Sharma&fontSize=42&fontColor=ffffff&fontAlignY=32&desc=AI%20%7C%20FinTech%20%7C%20Multi-Agent%20Systems&descAlignY=50&descSize=16" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f3460,100:533483&height=200&section=header&text=Aditya%20Narayana%20Sharma&fontSize=42&fontColor=ffffff&fontAlignY=32&desc=Founder%20%40%20Stratji%20%7C%20AI%20%C2%B7%20FinTech%20%C2%B7%20Analytics&descAlignY=52&descSize=16" alt="header" />
 
-**Full-stack engineer building intelligent systems at the intersection of AI, fintech, and local-first software — where agents collaborate, capital flows, and data never leaves your machine.**
+<p>
+  <b>Founder of Stratji: building on-device financial intelligence for Indian &amp; global equity markets.</b><br/>
+  <sub>AI agents · quantitative analytics · local-first software · your data never leaves your machine</sub>
+</p>
 
-[![Location](https://img.shields.io/badge/Based%20in-India-FF9933?style=for-the-badge&logoColor=white)](#)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aditya-sharma-31640b94)
-[![Focus](https://img.shields.io/badge/Focus-AI%20%7C%20FinTech%20%7C%20Full%20Stack-6f42c1?style=for-the-badge)](#)
-[![Philosophy](https://img.shields.io/badge/Philosophy-Local--First%20%2B%20Open%20Source-2ea44f?style=for-the-badge&logo=gnuprivacyguard&logoColor=white)](#)
+<a href="https://www.linkedin.com/in/aditya-sharma-31640b94"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:aditya.narayana.sharma@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<img src="https://img.shields.io/badge/Based%20in-Jaipur%2C%20India-FF9933?style=for-the-badge&logoColor=white" alt="Location" />
+<img src="https://img.shields.io/badge/Focus-AI%20%7C%20FinTech%20%7C%20Analytics-6f42c1?style=for-the-badge" alt="Focus" />
+<img src="https://img.shields.io/badge/Philosophy-Local--First%20%2B%20Zero--Cloud-2ea44f?style=for-the-badge&logo=gnuprivacyguard&logoColor=white" alt="Philosophy" />
+
+<br/><br/>
+
+<a href="#-about">About</a> •
+<a href="#-experience">Experience</a> •
+<a href="#-featured-stratji">Stratji</a> •
+<a href="#-selected-projects">Projects</a> •
+<a href="#-highlights">Highlights</a> •
+<a href="#%EF%B8%8F-tech-stack">Tech Stack</a> •
+<a href="#-lets-connect">Contact</a>
 
 </div>
 
 ---
 
-## 👤 Profile
+## 👤 About
 
-| | |
-|---|---|
-| 🎓 **Education** | M.Sc. Computer-Aided Mechanical Engineering — **RWTH Aachen University** 🇩🇪 · B.Tech. Mechatronics — **UPES Dehradun** 🇮🇳 |
-| 🏗️ **Experience** | Senior Mechanical Project Engineer — **Larsen & Toubro** · **Head of Consulting** — FinCom IIT Ropar |
-| 💼 **Currently** | Building at the intersection of **AI Systems, Financial Technology, and Full-Stack Development** |
-| 📈 **Domain** | Indian equity markets · AI-powered trading systems · Multi-agent workflows · Career tech |
-| 🤖 **Expertise** | LLMs (Claude, OpenAI, Groq) · Multi-agent orchestration · MCP Protocol · TypeScript · Python · Go · Swift |
-| 🧭 **Open to** | Collaborations on AI systems, fintech products, and open-source initiatives |
+<table>
+  <tr>
+    <td width="60%" valign="top">
+      I'm the founder of <b>Stratji</b>, a zero-cloud trading and research platform for retail investors.
+      <br/><br/>
+      My path runs from <b>mechatronics</b>, to delivering infrastructure at <b>Larsen &amp; Toubro</b>, to an M.Sc. at <b>RWTH Aachen</b>, to strategy and analytics at <b>Accenture</b> and applied-AI consulting.
+      <br/><br/>
+      Because of that background, I build software the way an engineer builds systems: with budgets, safety margins and audit trails, and aimed at real business decisions rather than demos.
+    </td>
+    <td width="40%" valign="top">
+      🎓 <b>M.Sc.</b> RWTH Aachen 🇩🇪<br/>
+      🎓 <b>B.Tech.</b> Mechatronics, UPES 🇮🇳<br/>
+      🚀 <b>Now:</b> Founder, Stratji<br/>
+      📈 <b>Domain:</b> Indian equities · market intelligence<br/>
+      🤖 <b>Core:</b> AI agents · RAG · MCP · Python · SQL<br/>
+      🧭 <b>Open to:</b> Analytics · Strategy · AI roles
+    </td>
+  </tr>
+</table>
 
-> 🔒 **Core principle:** Build intelligent systems that augment human decision-making. Data stays private. Open source by default.
-
----
-
-## 🚀 Flagship Projects
-
-### 🤖 [AI Hedge Fund](https://github.com/aditya-narayana-sharma/ai-hedge-fund) &nbsp;·&nbsp; `Python` &nbsp;·&nbsp; 🔥 actively developed
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/cbae3dcf-b571-490d-b0ad-3f0f035ac0d4" width="75%" alt="AI Hedge Fund" />
-</p>
-
-A **proof-of-concept multi-agent AI investment system** — 16+ specialized agents (Warren Buffett, Charlie Munger, Michael Burry, Aswath Damodaran, etc.) collaborate to analyze stocks, evaluate risk, and generate trading signals. Backtested with real market data.
-
-#### 🧠 Agent Architecture
-
-| Agent | Role |
-|---|---|
-| **Valuation** | Intrinsic value calculation, discounted cash flow analysis |
-| **Sentiment** | Market sentiment scoring from news and social signals |
-| **Fundamentals** | Financial ratio analysis and earnings evaluation |
-| **Technicals** | Chart patterns, moving averages, support/resistance |
-| **Risk Manager** | Portfolio volatility, position sizing, drawdown limits |
-| **Portfolio Manager** | Final trading decisions and order generation |
-
-#### ✨ Highlights
-
-- 🎓 Educational framework for understanding systematic investing
-- 🔄 Backtester with real historical data
-- 📊 Multi-LLM support (OpenAI, Groq, Ollama)
-- 🐳 Docker deployment for easy setup
-- 📈 Live output showing reasoning from each agent
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/e8ca04bf-9989-4a7d-a8b4-34e04666663b" width="75%" alt="AI Hedge Fund Output" />
-</p>
+> 🔒 **Core principle:** build intelligent systems that augment human decisions. Data stays on-device, and a human confirms every consequential action.
 
 ---
 
-### 📊 [Investment-Dashboard](https://github.com/aditya-narayana-sharma/Investment-Dashboard) &nbsp;·&nbsp; `TypeScript` &nbsp;·&nbsp; 🔥 actively developed
+## 💼 Experience
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/aditya-narayana-sharma/Investment-Dashboard/Visual-Overhaul/artifacts/audits/2026-08-09/screenshots/03-intelligence-desktop.png" width="80%" alt="Investment Dashboard" />
+<table>
+  <thead>
+    <tr><th align="left">Role</th><th align="left">Organisation</th><th align="left">Period</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>🚀 <b>Founder</b></td><td>Stratji · Jaipur</td><td>Dec 2025 – Present</td></tr>
+    <tr><td>🧠 <b>Consultant, SaaS/CaaS &amp; Applied AI</b></td><td>SG Consulting · Remote</td><td>Nov 2024 – Nov 2025</td></tr>
+    <tr><td>🔋 <b>Master's Thesis, Battery Research</b></td><td>TME, RWTH Aachen</td><td>Jun 2023 – Dec 2023</td></tr>
+    <tr><td>🔍 <b>Business Analyst, Strategy &amp; Market Research</b></td><td>Aachen Consulting Club e.V. · Aachen</td><td>Sep 2022 – Dec 2023</td></tr>
+    <tr><td>📊 <b>Intern, Market Research &amp; Analytics</b></td><td>Accenture GmbH · Kronberg</td><td>Sep 2021 – Feb 2022</td></tr>
+    <tr><td>🏗️ <b>Senior Mechanical Project Engineer, Project Planning &amp; Controls</b></td><td>Larsen &amp; Toubro · Vizag &amp; Meerut</td><td>Jul 2017 – Jul 2019</td></tr>
+    <tr><td>📚 <b>Head of Consulting</b></td><td>FinCom, IIT Ropar</td><td>—</td></tr>
+  </tbody>
+</table>
+
+---
+
+## 🚀 Featured: Stratji
+
+<p>
+  <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/macOS-Native%20App-000000?style=flat-square&logo=apple&logoColor=white" alt="macOS" />
+  <img src="https://img.shields.io/badge/Repo-Private-555555?style=flat-square&logo=github" alt="Private" />
+  <img src="https://img.shields.io/badge/Latest%20release-9%20Dec%202026-2ea44f?style=flat-square" alt="Latest release" />
 </p>
 
-A **private, local-first portfolio intelligence platform** — local-only Flask gateway on your Mac, runs a full dashboard with live Zerodha Kite integration, real-time market data, health tracking via HealthKit, portfolio analytics, and a native iOS app for remote access over Tailscale. Everything stays on your machine.
+<p align="center">
+  <img src="assets/stratji/stratji-sectors-heatmaps.jpg" width="92%" alt="Stratji sector heatmaps" />
+  <br/><sub><i>Sectors · PESTEL, shock exposure, sector scores and investability heatmaps</i></sub>
+</p>
 
-#### 🧭 Six Persistent Workspaces
+Stratji is a **fully local, zero-cloud financial intelligence platform** for Indian and global equity markets, built as a **native macOS app**. It brings research, sector analysis, portfolio and risk management, strategy design and execution together on the user's own machine. Users connect their own broker credentials, so Stratji never stores, routes or redistributes market data.
 
-| | |
-|---|---|
-| 💼 **Investment** | Action board, live Kite portfolio snapshot, positions, orders, GTTs, margins, macro scenario lab, analyst calls, risk views |
-| 🏭 **Sectoral Analytics** | Industry pulse, company rankings, PESTEL framework, Porter's Five Forces, benchmarks & decision gates per sector |
-| 📰 **Market Intelligence** | Action board, live newsletters & Axis Research, podcasts, earnings calendar, calendar + reminders |
-| 🩺 **Health & Wellness** | Private three-panel console — activity, sleep, heart, respiratory, mobility, nutrition tracked via HealthKit |
-| 🎨 **Algorithm Canvas** | Strategy tree builder with backtest capability, JSON export for roundtrip editing |
-| 📚 **Strategies** | Pre-built strategy library remapped to Nifty 500 stocks, read-only view with algorithm editor integration |
+### 📸 Inside the App
 
-#### 🏗️ Architecture
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/stratji/stratji-library-builder.jpg" alt="Strategy builder" /><br/>
+      <sub><b>Strategy Builder</b> · rule canvas, growth of ₹100 vs Nifty 50, drawdown, holdings over time</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="assets/stratji/stratji-sectors-money-flow.jpg" alt="Money flow" /><br/>
+      <sub><b>Money Flow</b> · where a company's revenue goes, from revenue to net profit</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="assets/stratji/stratji-sectors-value-chain.jpg" alt="Value chain" /><br/>
+      <sub><b>Value Chain</b> · industry life cycle and return-on-equity breakdown by sector</sub>
+    </td>
+    <td align="center">
+      <img src="assets/stratji/stratji-calls.jpg" alt="Analyst calls" /><br/>
+      <sub><b>Analyst Calls</b> · broker calls with targets, implied upside and a threat-flower view</sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="assets/stratji/stratji-briefing.jpg" width="70%" alt="Briefing" /><br/>
+      <sub><b>Briefing</b> · news flow, tone by publisher, newsletters, broker research and podcasts in one feed</sub>
+    </td>
+  </tr>
+</table>
+
+<sub>Screens use sample data. Portfolio, risk and personal views are not shown.</sub>
+
+### 🧩 Modules
+
+<table>
+  <tr>
+    <td width="50%" valign="top">📰 <b>Briefing</b><br/><sub>News, newsletters, broker research and podcasts, with tone scoring by publisher</sub></td>
+    <td width="50%" valign="top">🏭 <b>Sectors</b><br/><sub>Pulse, heatmaps, companies, money flow, value chain and decision views</sub></td>
+  </tr>
+  <tr>
+    <td valign="top">💼 <b>Portfolio &amp; Risk</b><br/><sub>Live Kite holdings, day P&amp;L, allocation, macro scenarios and option Greeks</sub></td>
+    <td valign="top">📈 <b>Analyst Calls &amp; Earnings</b><br/><sub>Broker calls with upside tracking, plus earnings KPIs and a results calendar</sub></td>
+  </tr>
+  <tr>
+    <td valign="top">🎨 <b>Strategy Library &amp; Builder</b><br/><sub>Rule-based strategies on a visual canvas with JSON export, backtested against Nifty 50</sub></td>
+    <td valign="top">🤖 <b>Satya</b><br/><sub>A research assistant that answers only from your own sources: broker research, mail, filings and the web</sub></td>
+  </tr>
+  <tr>
+    <td valign="top">👀 <b>Watchlist</b><br/><sub>Multi-symbol overlays across ranges and intervals</sub></td>
+    <td valign="top">⚡ <b>Live Execution</b><br/><sub>Zerodha Kite Connect orders behind human confirmation (broker approval in progress)</sub></td>
+  </tr>
+</table>
+
+### 🏗️ Architecture
 
 ```mermaid
-flowchart TD
-    subgraph CLIENTS["📱 Clients"]
-        IOS["iPhone app<br/>SwiftUI + WKWebView"]
-        MACB["Mac browser<br/>Dock app"]
+flowchart LR
+    subgraph DEVICE["🖥️ Stratji · on-device"]
+        UI["Mac app UI"] --> ENG["🧠 Analytics<br/>Polars · TA-Lib"]
+        UI --> BT["🔁 Backtester<br/>vectorbt · Backtrader"]
+        ENG --> DB[("🗄️ DuckDB + Parquet")]
+        BT --> DB
+        MCP["🔌 FastMCP tools"] --> ENG
+        UI --> SAFE["🛡️ Safety layer<br/>confirmation · audit log"]
     end
+    KITE["Zerodha Kite Connect"] -- "user's own credentials" --> DB
+    NEWS["Research · newsletters · news"] --> ENG
+    SAFE -- "confirmed orders" --> KITE
 
-    subgraph HOST["🖥️ Mac host — localhost only"]
-        GW["🌐 Flask gateway<br/>:5050"]
-        APP["⚛️ Vite dashboard<br/>:3000"]
-    end
-
-    subgraph SOURCES["🔌 Data sources"]
-        KITE["Kite MCP server · Go<br/>holdings · orders · GTT · margins"]
-        MAIL["Apple Mail<br/>Axis Research · Newsletters"]
-        HK["HealthKit<br/>activity · sleep · heart"]
-        MKT["Sector + earnings feeds"]
-    end
-
-    IOS -->|"Tailscale HTTPS"| GW
-    MACB --> GW
-    GW --> APP
-    APP --> KITE
-    APP --> MAIL
-    APP --> HK
-    APP --> MKT
-    APP --> PDF["🧾 Investment Brief PDF"]
-
-    classDef client fill:#1a1a2e,stroke:#0f3460,color:#ffffff
-    classDef host fill:#0f3460,stroke:#e94560,color:#ffffff
-    classDef src fill:#533483,stroke:#e94560,color:#ffffff
-    class IOS,MACB client
-    class GW,APP,PDF host
-    class KITE,MAIL,HK,MKT src
+    classDef dev fill:#0f3460,stroke:#e94560,color:#ffffff
+    classDef ext fill:#533483,stroke:#e94560,color:#ffffff
+    class UI,ENG,BT,DB,MCP,SAFE dev
+    class KITE,NEWS ext
 ```
 
-#### ✨ Highlights
+### ✨ Design Principles
 
-- 📈 **Live broker data** — holdings, positions, orders, GTTs, margins with 5-min auto-refresh
-- 🚦 **Honest freshness** — falls back to last validated snapshot when sources unavailable
-- 🗂️ **Three-lane action boards** — `To Do Today` · `Monitor` · `Completed Today` across all workspaces
-- 🎨 **Theme switcher** — Black, Dark, Sepia themes with viewport optimization
-- 📱 **Native iOS app** — SwiftUI app with HealthKit sync, offline recovery, Tailscale integration
-- 🧾 **PDF reports** — One-click Investment Brief export
-- 🔐 **Privacy first** — Tailscale Serve for remote access, never exposed to public internet
+- 🔐 **Zero-cloud:** all data, models and logs stay on the user's device
+- 🛡️ **Safety by default:** six safety layers for automated trading, including human-in-the-loop confirmation and an immutable audit log
+- 🤝 **Built with practitioners:** scoring weights and research workflows refined with feedback from SEBI-registered Research Analysts
+- 🏦 **Broker roadmap:** Zerodha at launch, then Groww, Upstox and others
 
----
-
-### 🎯 [Job Hunter](https://github.com/aditya-narayana-sharma/Job-Hunter) (career-ops) &nbsp;·&nbsp; `Node.js` &nbsp;·&nbsp; 🔥 actively developed
-
-<p align="center">
-  <img src="https://github.com/career-ops-hq/career-ops/blob/main/docs/demo.gif?raw=true" width="80%" alt="Job Hunter Demo" />
-</p>
-
-An **open-source AI-powered job search system** — paste a job URL or description, and AI agents evaluate fit, generate ATS-optimized tailored CVs, track applications, prep interviews, and analyze negotiation leverage. Featured in Wired & Business Insider.
-
-#### 🎭 Core Modes
-
-| Mode | What it does |
-|---|---|
-| **Auto-Pipeline** | Paste URL → Full A-H evaluation + PDF + tracker entry |
-| **A-H Evaluation** | Role summary, CV match scoring, gap analysis, legitimacy check |
-| **PDF Generation** | ATS-optimized CV tailored per job description with keyword injection |
-| **Portal Scanner** | Automatically scan 100+ pre-configured companies across Greenhouse, Ashby, Lever |
-| **Batch Processing** | Evaluate 10+ offers in parallel with headless workers |
-| **Interview Prep** | STAR story bank, behavioral question practice, post-interview debrief |
-| **Offer Analysis** | Salary comparison, contract clause walk-through, negotiation scripts |
-| **Pattern Analysis** | Rejection patterns, advance rates by channel, ghost job detection |
-
-#### ✨ Highlights
-
-- 🤖 Multi-agent evaluation (Claude, Qwen, Codex, OpenCode, Antigravity, Grok)
-- 📊 **740+ offers evaluated** · **100+ tailored CVs generated** · **1 dream role landed**
-- 🎨 Go-based terminal dashboard TUI with Bubble Tea
-- 🔄 Human-in-the-loop — AI evaluates, you decide
-- 📱 Local-first, open source, never auto-submits applications
-- 🌍 Multi-language support (English, Spanish, German, French, Portuguese, Korean, Japanese)
+<sub>Earlier web prototype: <a href="https://github.com/aditya-narayana-sharma/Investment-Dashboard">Investment-Dashboard</a></sub>
 
 ---
 
-## 🧱 Core Projects
+## 🧱 Selected Projects
 
-### 🔌 [kite-mcp-server](https://github.com/aditya-narayana-sharma/kite-mcp-server) &nbsp;·&nbsp; `Go` &nbsp;·&nbsp; Model Context Protocol Server
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔌 <a href="https://github.com/aditya-narayana-sharma/kite-mcp-server">kite-mcp-server</a></h3>
+      <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
+      <img src="https://img.shields.io/badge/MCP-Extended%20fork-6f42c1?style=flat-square" alt="MCP" />
+      <p>Extended Zerodha's MCP server with six tools: <code>buy_stocks</code>, <code>sell_stocks</code>, <code>create_gtt</code>, <code>get_order_status</code>, <code>optimize_portfolio</code>, <code>rebalance_portfolio</code>. Every order needs one explicit human confirmation.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📐 Kite Strategy Server</h3>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/FastMCP-Server-6f42c1?style=flat-square" alt="FastMCP" />
+      <p>Four Streak-style strategies on Kite historical data using pandas and numpy. Two-step confirmed execution, with <code>DRY_RUN</code> on by default.</p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3>🤖 <a href="https://github.com/aditya-narayana-sharma/ai-hedge-fund">AI Hedge Fund</a></h3>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/Fork-Research%20sandbox-555555?style=flat-square" alt="Fork" />
+      <p>Research sandbox for multi-agent investment reasoning, where persona, valuation, sentiment and risk agents debate a stock before a portfolio-manager agent decides.</p>
+    </td>
+    <td valign="top">
+      <h3>📚 <a href="https://github.com/aditya-narayana-sharma/Consulting-Casebook">Consulting-Casebook</a></h3>
+      <img src="https://img.shields.io/badge/PDF-40%2B%20pages-EC1C24?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="PDF" />
+      <p>Casebook written as Head of Consulting, FinCom IIT Ropar: frameworks, profitability, market entry, pricing and guesstimates. Used to prepare <b>100+ students</b> for consulting interviews.</p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3>📱 <a href="https://github.com/aditya-narayana-sharma/Commander">Commander</a></h3>
+      <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift" />
+      <a href="https://apps.apple.com/app/commander-app-launcher/id1636862100"><img src="https://img.shields.io/badge/App%20Store-Download-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="App Store" /></a>
+      <p>macOS menu-bar launcher for apps, files and folders, with keyboard shortcuts and a customisable menu.</p>
+    </td>
+    <td valign="top">
+      <h3>⏰ <a href="https://github.com/aditya-narayana-sharma/ReminderWidget">ReminderWidget</a></h3>
+      <img src="https://img.shields.io/badge/WidgetKit-iOS%2017%20%7C%20macOS%2014-F05138?style=flat-square&logo=swift&logoColor=white" alt="WidgetKit" />
+      <p>Native widget showing Apple Reminders due in the next three hours, filterable by list and tag.</p>
+    </td>
+  </tr>
+</table>
 
-A **secure MCP server layer over Zerodha Kite Connect API** — enables AI assistants (Claude, Codex) to access real-time trading data, manage orders, and analyze portfolios. Self-hosted or use the production instance at `mcp.kite.trade`.
+<details>
+<summary><b>📎 More repositories</b></summary>
+<br/>
 
-#### 🛠️ Tools Exposed
+| Repository | Stack | Summary |
+|---|---|---|
+| 🎯 [Job Hunter](https://github.com/aditya-narayana-sharma/Job-Hunter) | Node.js | Personal configuration of [career-ops](https://github.com/career-ops-hq/career-ops), a human-in-the-loop AI job-search pipeline |
+| 🗺️ [INDIAN-SHAPEFILES](https://github.com/aditya-narayana-sharma/INDIAN-SHAPEFILES) | Jupyter | Shapefiles and GeoJSON for India, ready for spatial analysis |
+| 🎨 [VQGAN-CLIP](https://github.com/aditya-narayana-sharma/VQGAN-CLIP) | Python | Local-first VQGAN+CLIP image synthesis without Colab |
+| 📡 [openai-agents-python](https://github.com/aditya-narayana-sharma/openai-agents-python) | Python | Reference fork: multi-agent workflow framework |
+| 📋 [modelcontextprotocol](https://github.com/aditya-narayana-sharma/modelcontextprotocol) | Docs | Reference fork: MCP specification |
 
-- `get_quotes` · `get_historical_data` · `get_holdings` · `get_positions` · `get_orders` · `place_order` · `cancel_order` · `get_gtts` · `place_gtt_order` · `modify_order` · `get_margins` · and more
-
-#### ✨ Highlights
-
-- 🔐 Secure authentication with session management
-- 🚀 Multiple deployment modes (HTTP, SSE, stdio, hybrid)
-- 📡 Comprehensive Kite API coverage
-- 🌐 Hosted version ready to use (no installation required)
-- 🧪 Full test suite with timing-dependent tests via `synctest`
-
----
-
-### 📚 [Consulting-Casebook](https://github.com/aditya-narayana-sharma/Consulting-Casebook) &nbsp;·&nbsp; `PDF` &nbsp;·&nbsp; Strategy & Business Cases
-
-A **comprehensive 40+ page consulting resource** developed as Head of Consulting at FinCom, IIT Ropar. Covers business frameworks, profitability analysis, market entry, growth strategy, pricing, and guesstimates for consulting interview prep.
-
-#### 📖 Curriculum
-
-- Consulting frameworks (3C, Porter's Five Forces, Ansoff, BCG, McKinsey 7S, SWOT, MECE)
-- Business case studies with real-world examples
-- Profitability and market entry analysis
-- Growth and pricing strategy frameworks
-- Estimation techniques and guesstimates
-- Case competition preparation workflow
-
-#### ✨ Impact
-
-- 🎓 Prepared 100+ students for consulting interviews
-- 📊 Structured problem-solving methodology
-- 💼 Industry-standard frameworks and examples
-
----
-
-### 📱 [Commander](https://github.com/aditya-narayana-sharma/Commander) &nbsp;·&nbsp; `Swift` &nbsp;·&nbsp; macOS App Launcher
-
-A **lightweight app launcher for macOS** — speedy access to apps, files, and folders via system menu. Built with Swift and SwiftUI, available on the App Store.
-
-#### ✨ Features
-
-- ⚡ Fast app/file/folder access with keyboard shortcuts
-- 🎨 Customizable menu with checkboxes for toggling items
-- 🖱️ System menu integration
-- 📱 Clean native macOS UI
-
-**[Download from App Store](https://apps.apple.com/app/commander-app-launcher/id1636862100)**
-
----
-
-### ⏰ [ReminderWidget](https://github.com/aditya-narayana-sharma/ReminderWidget) &nbsp;·&nbsp; `Swift` &nbsp;·&nbsp; iOS 17+ / macOS 14+
-
-A **native WidgetKit widget** surfacing Apple Reminders due in the next three hours — filterable by list and tag, with URL preview toggle, configurable directly from the widget settings.
-
----
-
-### 🗺️ [INDIAN-SHAPEFILES](https://github.com/aditya-narayana-sharma/INDIAN-SHAPEFILES) &nbsp;·&nbsp; `Jupyter`
-
-Geospatial data — shapefiles and GeoJSON for various categories across India. Ready for geographic analysis, mapping, and spatial visualization projects.
+</details>
 
 ---
 
-### 🎨 [VQGAN-CLIP](https://github.com/aditya-narayana-sharma/VQGAN-CLIP) &nbsp;·&nbsp; `Python`
+## 🌟 Highlights
 
-Running VQGAN+CLIP locally instead of Colab — an early local-first experiment in generative image synthesis without cloud dependencies.
+<table>
+  <tr>
+    <td align="center" width="25%">🏗️<br/><b>₹13 Cr</b><br/><sub>delivered under budget, 4 months early, on a ₹100 Cr L&amp;T sub-project</sub></td>
+    <td align="center" width="25%">🚆<br/><b>8 sites</b><br/><sub>mechanical operations led on the Eastern Dedicated Freight Corridor</sub></td>
+    <td align="center" width="25%">🛡️<br/><b>6 safety layers</b><br/><sub>human-confirmed, audit-logged live trading architecture</sub></td>
+    <td align="center" width="25%">🎓<br/><b>100+ students</b><br/><sub>prepared for consulting interviews at FinCom, IIT Ropar</sub></td>
+  </tr>
+</table>
+
+- 🧠 **Applied AI:** delivered GenAI/RAG workflows, CRM/ERP automation and KPI dashboard frameworks for SMEs at SG Consulting
+- 📊 **Strategy & research:** analysed DACH insurance and banking markets and wrote industrial and automotive technology reports at Accenture
+- 🔌 **Trading infrastructure:** built confirmation-gated MCP tools that let AI assistants act safely on a live brokerage account
 
 ---
 
-### 📡 [openai-agents-python](https://github.com/aditya-narayana-sharma/openai-agents-python) &nbsp;·&nbsp; `Python`
-
-A **lightweight framework for multi-agent workflows** — reference architecture for building collaborative agent systems.
-
----
-
-### 📋 [modelcontextprotocol](https://github.com/aditya-narayana-sharma/modelcontextprotocol) &nbsp;·&nbsp; Reference Implementation
-
-The **Model Context Protocol specification and documentation** — how modern AI tools expose data to LLM clients in a standardized way.
-
----
-
-## 🛠️ Technology Stack
+## 🛠️ Tech Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=py,ts,js,go,swift,nextjs,react,flask,nodejs,tailwind&theme=dark" alt="stack row 1" /><br/>
+<img src="https://skillicons.dev/icons?i=py,ts,js,go,swift,react,nextjs,flask,nodejs,tailwind&theme=dark" alt="stack row 1" /><br/>
 <img src="https://skillicons.dev/icons?i=sqlite,postgres,docker,git,linux,apple,xcode,vercel,cloudflare&theme=dark" alt="stack row 2" />
 
 </div>
 
+<br/>
+
 | Layer | Tooling |
 |---|---|
-| 🐍 **Languages** | Python · TypeScript · Swift · Go · SQL · Bash |
-| ⚛️ **Web & App** | React · Vite · Next.js · Flask · SwiftUI · WidgetKit · WKWebView |
-| 🤖 **AI & Agents** | Claude (Anthropic) · OpenAI (GPT-4) · Groq · LangChain · LangGraph · Multi-agent orchestration · MCP |
-| 💹 **Finance** | Zerodha Kite Connect · yfinance · Financial Datasets · derivatives analysis · sector analytics |
-| 📊 **Data & Analytics** | DuckDB · Parquet · Polars · Pandas · TA-Lib · Jupyter · Time-series analysis |
-| 🧰 **Infrastructure** | Tailscale · Docker · GitHub Actions · Playwright · Waitress · Go Bubble Tea TUI |
-| 🔐 **Privacy & Security** | Local-first architecture · Tailscale Serve · HealthKit · Keychain · encrypted pairing |
+| 🐍 **Languages** | Python · SQL · TypeScript · Swift · Go · Bash |
+| 📊 **Data & Analytics** | DuckDB · Parquet · Polars · Pandas · scikit-learn · XGBoost · TA-Lib |
+| 🔁 **Quant & Backtesting** | vectorbt · Backtrader · time-series analysis |
+| 🤖 **AI & Agents** | Claude · OpenAI · Groq · Ollama · RAG · embeddings & vector DBs · MCP / FastMCP · TensorFlow |
+| 📈 **BI & Visualisation** | Streamlit · Dash · Looker Studio · Matplotlib · Seaborn |
+| ⚛️ **Apps & Infra** | React · Vite · Flask · SwiftUI · Docker · Tailscale · GitHub Actions · Playwright |
+| 🧭 **Ways of Working** | Agile & Waterfall · Jira · Confluence · Lean Six Sigma methods |
 
 ---
 
-## 🌟 Key Achievements
+## 📌 Currently
 
-| | |
-|---|---|
-| 🤖 **16+ Agent System** | Architected multi-agent AI hedge fund with specialized investment personas |
-| 📊 **6-Workspace Dashboard** | Built comprehensive local-first portfolio platform with 100,000+ lines of code |
-| 🎯 **740+ Job Evaluations** | AI-powered career system that evaluated offers and generated tailored CVs |
-| 📱 **Native Cross-Platform** | Shipped iOS/macOS apps with SwiftUI, HealthKit integration, and Tailscale networking |
-| 🔌 **MCP Pioneer** | Early adopter implementing Model Context Protocol for trading API access |
-| 📚 **Career Guidance** | Led consulting case prep for 100+ students as Head of Consulting, FinCom IIT Ropar |
-| 🏆 **Open Source** | Featured in Wired, Business Insider, ProductHunt; multi-language i18n support |
-
----
-
-## 📌 Currently Exploring
-
-- 🧩 **Local data services** — Markets, health, notes and files all running on your own machine
-- 🤖 **Agentic workflows** — Multi-agent systems for systematic research, trading, and decision-making
-- 🔌 **MCP integrations** — Standardizing how AI tools access real-world APIs and data sources
-- 🛡️ **Safety-layered automation** — Confirmation gates and audit logs before live trading
-- 📉 **Strategy research** — EMA crossovers, RSI momentum, Bollinger bands, backtested frameworks
-- 🌍 **Privacy infrastructure** — Tailscale, local-first design, end-to-end encryption by default
+- ⚡ **Building:** confirm-gated buy/sell, GTT and trailing-stop orders in Stratji via Kite Connect
+- 🏦 **Expanding:** support for more brokers (Groww, Upstox) after the Zerodha-first MVP
+- 🧮 **Refining:** composite stock and sector scoring with feedback from SEBI-registered analysts
+- 🎓 **Certifying:** NISM SEBI Research Analyst · IBM RAG & Agentic AI *(in progress)*
 
 ---
 
@@ -300,12 +290,11 @@ The **Model Context Protocol specification and documentation** — how modern AI
 
 <div align="center">
 
-[![Followers](https://img.shields.io/github/followers/aditya-narayana-sharma?style=for-the-badge&logo=github&label=Followers&color=0f3460&labelColor=1a1a2e)](https://github.com/aditya-narayana-sharma)
-[![Repos](https://img.shields.io/badge/Public%20Repos-12-533483?style=for-the-badge&logo=github&labelColor=1a1a2e)](https://github.com/aditya-narayana-sharma?tab=repositories)
-[![Last commit](https://img.shields.io/github/last-commit/aditya-narayana-sharma/Investment-Dashboard?style=for-the-badge&logo=git&logoColor=white&label=Last%20Commit&color=2ea44f&labelColor=1a1a2e)](https://github.com/aditya-narayana-sharma/Investment-Dashboard/commits/main)
-[![Top language](https://img.shields.io/github/languages/top/aditya-narayana-sharma/Investment-Dashboard?style=for-the-badge&logo=typescript&logoColor=white&color=3178c6&labelColor=1a1a2e)](https://github.com/aditya-narayana-sharma/Investment-Dashboard)
+<a href="https://github.com/aditya-narayana-sharma"><img src="https://img.shields.io/github/followers/aditya-narayana-sharma?style=for-the-badge&logo=github&label=Followers&color=0f3460&labelColor=1a1a2e" alt="Followers" /></a>
+<img src="https://img.shields.io/badge/Stratji%20latest%20release-9%20Dec%202026-2ea44f?style=for-the-badge&logo=git&logoColor=white&labelColor=1a1a2e" alt="Stratji latest release" />
+<img src="https://img.shields.io/badge/Stratji%20stack-Swift%20%C2%B7%20Python-F05138?style=for-the-badge&logo=swift&logoColor=white&labelColor=1a1a2e" alt="Stratji stack" />
 
-🏅 **Achievements** — 🦈 Pull Shark · 👥 Pair Extraordinaire · ⚡ Quickdraw · 🤠 YOLO
+<sub>Most of my active work, including Stratji, lives in private repositories.</sub>
 
 </div>
 
@@ -313,15 +302,16 @@ The **Model Context Protocol specification and documentation** — how modern AI
 
 <div align="center">
 
-### 🤝 Let's Connect
+## 🤝 Let's Connect
 
-Always happy to talk **AI systems, fintech, full-stack architecture, and local-first software design**.
+<p>Open to <b>analytics, strategy and AI roles</b>, fintech collaborations, and traders who'd like to beta-test <b>Stratji</b>.</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-aditya--sharma-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aditya-sharma-31640b94)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aditya-narayana-sharma)
-[![Email](https://img.shields.io/badge/Email-Get%20In%20Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aditya@example.com)
+<a href="https://www.linkedin.com/in/aditya-sharma-31640b94"><img src="https://img.shields.io/badge/LinkedIn-aditya--sharma-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/aditya-narayana-sharma"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="mailto:aditya.narayana.sharma@gmail.com"><img src="https://img.shields.io/badge/Email-aditya.narayana.sharma%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
-<sub>Built in India 🇮🇳 — building intelligent systems, one agent at a time.</sub>
+<br/><br/>
+<sub>Built in Jaipur 🇮🇳 · on-device intelligence, one strategy at a time.</sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:533483,100:0f3460&height=120&section=footer" alt="footer" />
 
